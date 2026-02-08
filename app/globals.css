@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.product-card {
+  @apply bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-200 hover:shadow-xl hover:scale-105;
+}
+
+.product-card img {
+  @apply w-full h-48 object-cover;
+}
+
+.product-card-content {
+  @apply p-4;
+}
+
+.product-card h3 {
+  @apply text-lg font-semibold text-gray-900 mb-2;
+}
+
+.product-card .price {
+  @apply text-2xl font-bold text-blue-600;
+}
+
+.product-card .category {
+  @apply text-sm text-gray-500 mb-2;
+}
+
+.specifications {
+  @apply bg-gray-50 rounded-lg p-4 mt-6;
+}
+
+.specifications h3 {
+  @apply text-lg font-semibold mb-3;
+}
+
+.specifications table {
+  @apply w-full;
+}
+
+.specifications td {
+  @apply py-2;
+}
+
+.specifications td:first-child {
+  @apply font-medium text-gray-700 w-1/3;
+}
+
+.specifications td:last-child {
+  @apply text-gray-600;
+}
+
+.out-of-stock {
+  @apply bg-red-100 text-red-800 px-2 py-1 rounded text-sm font-medium;
+}
+
+.in-stock {
+  @apply bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-medium;
+}
